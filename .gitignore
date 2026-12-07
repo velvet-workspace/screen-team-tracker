@@ -1,0 +1,9 @@
+*.sqlite*
+*.db
+*.key
+*.pem
+.env*
+*.secret
+*.sql
+node_modules/
+.wrangler/
