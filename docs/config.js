@@ -1,2 +1,2 @@
-// Public endpoint only. Set after the private backend passes acceptance.
-window.SCREEN_TRACKER_API = '';
+﻿// Public API endpoint. Access is enforced by the private Cloudflare Worker secrets.
+window.SCREEN_TRACKER_API = 'https://screen-team-tracker-api.velvetos-vf.workers.dev/api';
